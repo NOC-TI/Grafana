@@ -1,0 +1,55 @@
+{
+"type": "FeatureCollection",
+"features": [
+{
+"type": "Feature",
+"properties": {"zona": "NORTE"},
+"geometry": {
+"type": "Polygon",
+"coordinates": [[
+[-75,12], [-70,12], [-70,8], [-75,8], [-75,12]
+]]
+}
+},
+{
+"type": "Feature",
+"properties": {"zona": "CENTRO"},
+"geometry": {
+"type": "Polygon",
+"coordinates": [[
+[-75,8], [-70,8], [-70,4], [-75,4], [-75,8]
+]]
+}
+},
+{
+"type": "Feature",
+"properties": {"zona": "ORIENTE"},
+"geometry": {
+"type": "Polygon",
+"coordinates": [[
+[-70,8], [-66,8], [-66,2], [-70,2], [-70,8]
+]]
+}
+},
+{
+"type": "Feature",
+"properties": {"zona": "SUR"},
+"geometry": {
+"type": "Polygon",
+"coordinates": [[
+[-75,4], [-70,4], [-70,-2], [-75,-2], [-75,4]
+]]
+}
+},
+{
+"type": "Feature",
+"properties": {"zona": "EJE CAFETERO"},
+"geometry": {
+"type": "Polygon",
+"coordinates": [[
+[-76,6], [-75,6], [-75,4.5], [-76,4.5], [-76,6]
+]]
+}
+}
+]
+}
